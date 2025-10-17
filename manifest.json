@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Video Player Extension",
+  "description": "Cause left and right arrows and spacebar don't work there",
+  "version": "1.0",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+   "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contents.js"]
+    }
+  ]
+}
